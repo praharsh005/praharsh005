@@ -10,6 +10,12 @@
 
 </div>
 
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=800&color=F97316&center=true&vCenter=true&multiline=false&width=580&lines=Aspiring+AI+Engineer+%7C+B.Tech+CSE+(AI%2FML);Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Machine+Learning;Building+Backend+Systems+%26+Intelligent+Apps)](https://git.io/typing-svg)
+
+</div>
+
 ---
 
 ## A bit about me
