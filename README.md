@@ -77,7 +77,7 @@ A modular, desktop arcade game developed to apply object-oriented design princip
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=praharsh005&theme=github-dark-blue&hide_border=true&background=0D1117)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=praharsh005&theme=dark&hide_border=true&background=0D1117&ring=F97316&fire=F97316&currStreakLabel=F97316&currStreakNum=F97316&sideNums=F97316)](https://git.io/streak-stats)
 
 </div>
 
