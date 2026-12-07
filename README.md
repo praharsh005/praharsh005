@@ -86,7 +86,11 @@ A modular, desktop arcade game developed to apply object-oriented design princip
 <div align="center">
 
 **Let's build something together.**  
-Reach out at [maddukurishanmukh2005@gmail.com](mailto:maddukurishanmukh2005@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/shanmukh-maddukuri/).
+Reach out at 
+<!-- Social Badges -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shanmukh-maddukuri/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maddukurishanmukh2005@gmail.com)
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F2937&height=100&section=footer" width="100%" />
 
