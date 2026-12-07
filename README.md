@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F2937&height=180&section=header&text=Shanmukh%20Naga%20Praharsh&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Python%20Developer%20%7C%20Software%20Engineer%20Aspirant%20%7C%20CSE%20(AI/ML)&descAlignY=62&descSize=16&descColor=9CA3AF" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F2937&height=180&section=header&text=Shanmukh%20Naga%20Praharsh&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%20Engineer%20Aspirant%20%7C%20CSE%20(AI/ML)&descAlignY=62&descSize=16&descColor=9CA3AF" width="100%" />
 
 <!-- Social Badges -->
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/praharsh005)
