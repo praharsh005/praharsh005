@@ -86,16 +86,6 @@ A machine learning application that classifies news articles as REAL or FAKE usi
 
 ---
 
-## Certifications
-
-| Certification | Issuing Organization |
-| :--- | :--- |
-| **CS50's Introduction to Programming with Python** | Harvard University |
-| **Python Full Stack** | EduSkills Academy |
-| **Multicloud Network Associate** | Aviatrix |
-
----
-
 ## GitHub Activity
 
 <div align="center">
