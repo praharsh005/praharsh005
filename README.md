@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <!-- Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F2937&height=180&section=header&text=Shanmukh%20Naga%20Praharsh&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%20Engineer%20Aspirant%20%7C%20CSE%20(AI/ML)&descAlignY=62&descSize=16&descColor=9CA3AF" width="100%" />
@@ -31,6 +31,7 @@ certifications :
   - Python Full Stack (EduSkills Academy)
   - Multicloud Network Associate (Aviatrix)
 ```
+
 ---
 
 ## Technical Skills
@@ -39,33 +40,49 @@ certifications :
 | :--- | :--- |
 | **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) |
 | **Backend & Databases** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-1F2937?style=for-the-badge&logo=fastapi&logoColor=white) |
-| **Tools & Platforms** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black) |
+| **AI & Machine Learning** | ![ML](https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![NLP](https://img.shields.io/badge/NLP-7B61FF?style=for-the-badge) ![LLM](https://img.shields.io/badge/LLMs-412991?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0D9488?style=for-the-badge) ![Gemini](https://img.shields.io/badge/Gemini_LLM-4285F4?style=for-the-badge&logo=google&logoColor=white) |
+| **Tools & Platforms** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) |
 | **Core Concepts** | Data Structures & Algorithms (DSA) • Object-Oriented Programming (OOP) • Database Design • API Development |
 
 ---
 
 ## Featured Projects
 
-### 1. [GeM Price Comparison Platform](https://github.com/praharsh005/GeM-price-comparison)
-**`FastAPI` `PostgreSQL` `REST APIs` `Data Scraping`**
+### 1. [PennyPilot AI – Personal Finance Management](https://github.com/praharsh005/PennyPilot-AI)
 
-A price comparison application built to compare products across the Government e-Marketplace (GeM) and major e-commerce platforms.
-* Built data collection pipelines and product-matching logic to surface real-time price insights.
-* Designed relational database schemas in PostgreSQL and exposed data via FastAPI endpoints.
+**`Python` `FastAPI` `PostgreSQL` `Machine Learning` `Docker` `LLMs`**
 
-### 2. [Fake News Detection System](https://github.com/praharsh005/Fake-News-Detection-System)
-**`Python` `Machine Learning` `NLP`**
+An AI-powered personal finance application for managing budgets, tracking expenses and generating financial insights.
 
-A text classification application that identifies potentially misleading or fake news articles.
-* Implemented text preprocessing, cleaning, and feature extraction pipelines.
-* Trained and evaluated classification models to generate real-time authenticity predictions.
+- Developed Android and backend components with FastAPI and PostgreSQL.
+- Implemented automated transaction categorization, spending analytics and an optional LLM-powered assistant.
 
-### 3. [Alien Invasion – Interactive Arcade Game](https://github.com/praharsh005/Alien-Invasion)
-**`Python` `OOP`**
+### 2. [BGrow – AI Business Advisory Platform](https://github.com/praharsh005/BGrow_Business_AI)
 
-A modular, desktop arcade game developed to apply object-oriented design principles.
-* Implemented player controls, enemy wave mechanics, collision detection, and dynamic scoring.
-* Structured the codebase into reusable classes for clean state management and maintainability.
+**`Python` `FastAPI` `Gemini` `Groq` `SQLAlchemy` `Docker`**
+
+An AI-driven business management platform designed to help small retailers make data-driven decisions.
+
+- Built features for POS billing, inventory management and business analytics.
+- Integrated Gemini and Groq LLMs for business recommendations and AI-powered insights.
+
+### 3. [GeM Price Comparison Platform](https://github.com/praharsh005/GeM-price-comparison)
+
+**`Python` `FastAPI` `PostgreSQL` `REST APIs` `Data Scraping`**
+
+A product price comparison platform designed to simplify product discovery and price analysis on Government e-Marketplace.
+
+- Worked on product comparison, data collection and backend application components.
+- Used a backend-oriented stack featuring FastAPI and PostgreSQL.
+
+### 4. [Fake News Detection System](https://github.com/praharsh005/Fake-News-Detection-System)
+
+**`Python` `Machine Learning` `NLP` `Scikit-learn` `TF-IDF` `Streamlit`**
+
+A machine learning application that classifies news articles as REAL or FAKE using NLP techniques.
+
+- Implemented text preprocessing and TF-IDF feature extraction.
+- Trained a Logistic Regression model and developed an interactive Streamlit interface.
 
 ---
 
@@ -91,12 +108,12 @@ A modular, desktop arcade game developed to apply object-oriented design princip
 
 <div align="center">
 
-**Let's build something together.**  
-Reach out at 
-<!-- Social Badges -->
+**Let's build something together.**
+
+Reach out at
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shanmukh-maddukuri/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maddukurishanmukh2005@gmail.com)
-
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F2937&height=100&section=footer" width="100%" />
 
